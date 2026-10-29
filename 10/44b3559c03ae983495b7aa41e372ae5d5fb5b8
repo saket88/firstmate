@@ -1,0 +1,16 @@
+bin/fm-spawn.sh
+  h_dd9f636301ebb7 242,360-376,884,888
+tests/fm-spawn-dispatch-profile.test.sh
+  h_dd9f636301ebb7 306-309
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1044b3559c03ae983495b7aa41e372ae5d5fb5b8",
+  "prompts": {},
+  "humans": {
+    "h_dd9f636301ebb7": {
+      "author": "Saket Puranik <saket@firstmate.ai>"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+tests/fm-teardown-endpoint-safety.test.sh
+  s_904110cd5dbd48::t_584d8637f6643b 53-58,735,756-789,812,928,1016,1223,1255,1269,1671
+bin/fm-spawn.sh
+  s_904110cd5dbd48::t_c4638329a0b2fd 7562
+  s_904110cd5dbd48::t_584d8637f6643b 758-761,5763-5839,7536-7544,7572,8362-8365,8568-8569,8578
+tests/fm-backlog-atomicity.test.sh
+  s_904110cd5dbd48::t_584d8637f6643b 133-136
+tests/fm-teardown.test.sh
+  s_904110cd5dbd48::t_584d8637f6643b 4709-4797,6817-6819
+docs/architecture.md
+  s_904110cd5dbd48::t_584d8637f6643b 481
+tests/fm-kimi-harness.test.sh
+  s_904110cd5dbd48::t_584d8637f6643b 282-285
+tests/fm-spawn-herdr-lease.test.sh
+  s_904110cd5dbd48::t_584d8637f6643b 108-111,120-124,533-582,589-591
+bin/fm-teardown.sh
+  s_904110cd5dbd48::t_584d8637f6643b 85-92,2746-2819,3834-3836,4207,4227,4361
+tests/fm-send-strict.test.sh
+  s_904110cd5dbd48::t_584d8637f6643b 203-228,285
+tests/fm-kiro-harness.test.sh
+  s_904110cd5dbd48::t_584d8637f6643b 442-445
+bin/fm-send.sh
+  s_904110cd5dbd48::t_584d8637f6643b 486
+tests/fm-remote-secondmate-parent-binding.test.sh
+  s_904110cd5dbd48::t_584d8637f6643b 235-240,249-251
+bin/fm-backend.sh
+  s_904110cd5dbd48::t_584d8637f6643b 1452-1454,1483-1495
+tests/fm-backend.test.sh
+  s_904110cd5dbd48::t_584d8637f6643b 1212,1262-1320,1747-1749,1752,1755,1944
+docs/herdr-backend.md
+  s_904110cd5dbd48::t_584d8637f6643b 64-65
+tests/fm-public-followup.test.sh
+  s_904110cd5dbd48::t_584d8637f6643b 118-137,894,909,912,932,943,946,964,981,984,999,1014,1017,1033,1043,1046,1096,1110,1113,1138,1149,1152,1170,1186,1189,1532,1557,1560,1594,1597
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a719e36c8327387c3fcf1a177a1edad231a750e7",
+  "prompts": {},
+  "sessions": {
+    "s_904110cd5dbd48": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_dbb099fb1ffeHhV15gPLO7l1aR",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "Saket Puranik <saket@firstmate.ai>"
+    }
+  }
+}
